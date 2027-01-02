@@ -33,6 +33,7 @@ A collection of LeetCode questions, with my own solutions added, with time and s
 | [1979-find-greatest-common-divisor-of-array](https://github.com/singhhshaurya/leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2301-match-substring-after-replacement](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions, with my own solutions added, with time and s
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/singhhshaurya/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhhshaurya/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/singhhshaurya/leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions, with my own solutions added, with time and s
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/singhhshaurya/leetcode-solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/singhhshaurya/leetcode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/singhhshaurya/leetcode-solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/singhhshaurya/leetcode-solutions/tree/master/3090-maximum-length-substring-with-two-occurrences) |
@@ -431,4 +434,8 @@ A collection of LeetCode questions, with my own solutions added, with time and s
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/singhhshaurya/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/singhhshaurya/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
